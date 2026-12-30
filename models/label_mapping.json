@@ -1,0 +1,20 @@
+{
+  "categories": [
+    "Assessment",
+    "Attendance",
+    "Schedule",
+    "Technical"
+  ],
+  "label_to_idx": {
+    "Assessment": 0,
+    "Attendance": 1,
+    "Schedule": 2,
+    "Technical": 3
+  },
+  "idx_to_label": {
+    "0": "Assessment",
+    "1": "Attendance",
+    "2": "Schedule",
+    "3": "Technical"
+  }
+}

@@ -1,0 +1,34 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit secrets & local environment files
+.streamlit/secrets.toml
+.env
+.env.*
+*.secret
+
+# Testing & Jupyter caches
+.pytest_cache/
+.ipynb_checkpoints/
+notebooks/nb_artifacts/
+
+# Local SQLite database (runtime ticket data — ephemeral on Streamlit Cloud)
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+
+# Exported runtime CSVs
+exports/
+outputs/exports/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

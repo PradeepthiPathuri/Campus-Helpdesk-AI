@@ -1,0 +1,241 @@
+ticket_id,message,category,split
+T001,There is no storage left on my lab desktop,Technical,validation
+T002,Please share my session-wise attendance report,Attendance,test
+T003,The Jupyter kernel disconnects when I run a cell,Technical,train
+T004,My approved leave still appears as an absence,Attendance,train
+T005,The attendance register shows absence on a day with no class,Attendance,validation
+T006,Where can I find the weekly training schedule,Schedule,train
+T007,When is the replacement class planned,Schedule,train
+T008,I missed the quiz and want to request another attempt,Assessment,train
+T009,Can you confirm the correct timing for our batch,Schedule,test
+T010,The lab machine shows a disk space error,Technical,validation
+T011,The quiz result has not been published for me,Assessment,train
+T012,Please confirm whether training will take place on the holiday,Schedule,train
+T013,My audio device is missing from the online meeting settings,Technical,train
+T014,Please consider my leave request for recruitment activities,Attendance,train
+T015,I want to download the record of classes I attended,Attendance,test
+T016,How will the mini project be evaluated,Assessment,train
+T017,Pip gives an installation error for the library,Technical,train
+T018,I want to request more time for the practical submission,Assessment,train
+T019,Please share the venue for tomorrow's training,Schedule,train
+T020,What time should our team be ready to present,Schedule,train
+T021,One correct answer appears to have received zero marks,Assessment,train
+T022,I could not finish the practical assessment within the allotted time,Assessment,test
+T023,I will miss the class due to a family function,Attendance,train
+T024,Please allow extra time to complete my assignment,Assessment,train
+T025,The practical submission is still awaiting evaluation,Assessment,train
+T026,What day is the next unit scheduled to start,Schedule,validation
+T027,I submitted a leave letter but it is not reflected,Attendance,train
+T028,The timetable shows two different timings for the same class,Schedule,test
+T029,Will tomorrow's training be held virtually or on campus,Schedule,train
+T030,I could not reach training on time because of a college class,Attendance,test
+T031,Please confirm the due date of the practical task,Assessment,validation
+T032,My attendance record is incorrect for yesterday,Attendance,train
+T033,Can my late arrival be recorded in the attendance register,Attendance,train
+T034,Please confirm the time slot for the project demonstration,Schedule,test
+T035,The class video is not loading on the portal,Technical,train
+T036,I want to verify the date of the upcoming workshop,Schedule,test
+T037,I joined the online session but my presence is missing,Attendance,validation
+T038,The LMS shows an error when I attach my notebook,Technical,train
+T039,Please confirm the mode of the upcoming class,Schedule,train
+T040,My leave approval has not been updated yet,Attendance,test
+T041,I accidentally uploaded the incorrect solution,Assessment,train
+T042,The notebook stops responding during code execution,Technical,train
+T043,Is there a change in the trainer for the upcoming class,Schedule,train
+T044,The meeting application cannot access my microphone,Technical,train
+T045,The LMS home screen does not respond,Technical,validation
+T046,Please consider moving the session to a later time,Schedule,train
+T047,Please verify my presence in the virtual class,Attendance,validation
+T048,What attendance percentage is required for the program,Attendance,train
+T049,The lab computer does not start,Technical,train
+T050,When will our next class begin,Schedule,train
+T051,I need an extension for the assignment deadline,Assessment,train
+T052,The installed Python environment is not detected,Technical,test
+T053,My allocated desktop is not switching on,Technical,train
+T054,I would like to understand how my project was graded,Assessment,train
+T055,I was present but my attendance is marked absent,Attendance,train
+T056,I enter my credentials but the sign-in page returns an error,Technical,train
+T057,The learning video shows a playback error,Technical,train
+T058,I arrived late and need to explain my late entry,Attendance,train
+T059,Can I submit the assignment after the due date,Assessment,train
+T060,Please tell me the required format for assignment submission,Assessment,train
+T061,Can you explain the requirements of the assigned exercise,Assessment,train
+T062,Is there a class on the public holiday,Schedule,train
+T063,Please share the process to request permission for absence,Attendance,train
+T064,I need to know whether to join remotely or come to the classroom,Schedule,train
+T065,My LMS login is failing,Technical,train
+T066,I think my quiz answer was graded incorrectly,Assessment,train
+T067,Please confirm the end time of the class,Schedule,validation
+T068,Will partial attendance be counted for the session,Attendance,train
+T069,How do I apply for leave before missing a session,Attendance,train
+T070,My assignment is showing as not graded,Assessment,train
+T071,Please clarify what output the practical task requires,Assessment,train
+T072,The system reports insufficient storage space,Technical,validation
+T073,I need a copy of my attendance record,Attendance,test
+T074,Can I submit a revised solution for reassessment,Assessment,validation
+T075,I will be absent because of a placement interview,Attendance,train
+T076,I need help unlocking my LMS account,Technical,train
+T077,The recorded session keeps buffering and never plays,Technical,train
+T078,I cannot attend training due to an interview,Attendance,train
+T079,What is the duration of the scheduled workshop,Schedule,validation
+T080,I need permission to take leave for a family event,Attendance,train
+T081,The downloaded notebook appears to be corrupted,Technical,train
+T082,I cannot log in to the learning portal,Technical,train
+T083,I want to request a change in the training schedule,Schedule,train
+T084,Is the next session online or offline,Schedule,train
+T085,Can you share the timetable for this week,Schedule,train
+T086,The portal says my account has been disabled,Technical,train
+T087,When is the last date to submit the coding exercise,Assessment,validation
+T088,I heard the session timing was changed and need confirmation,Schedule,train
+T089,My attendance for the first half was not recorded,Attendance,train
+T090,I get a file format error while opening the notebook,Technical,train
+T091,Please share the schedule for the postponed session,Schedule,train
+T092,I need the submission instructions for the practical assessment,Assessment,train
+T093,Please let me know the status of my permission to be absent,Attendance,test
+T094,Could the quiz question be checked for an error,Assessment,test
+T095,Please review the attendance entry for the cancelled class,Attendance,validation
+T096,When is our team presentation scheduled,Schedule,train
+T097,What is the timing of my team's demonstration,Schedule,test
+T098,My notebook file opens as a blank page,Technical,train
+T099,I need permission to attempt the quiz again,Assessment,train
+T100,Can the session timing be changed due to a college lecture,Schedule,train
+T101,I was marked absent for a cancelled session,Attendance,validation
+T102,The password reset link does not open,Technical,test
+T103,Please clarify which session time is correct,Schedule,test
+T104,I need clarification about an ambiguous question in the test,Assessment,test
+T105,I need leave to attend a college interview,Attendance,train
+T106,My quiz marks are not visible in the results,Assessment,train
+T107,I want to check the dates and timings of this week's sessions,Schedule,train
+T108,Can I retake the assessment that I missed,Assessment,train
+T109,May I redo my practical work to improve my marks,Assessment,validation
+T110,Please review the marks for my assessment response,Assessment,train
+T111,The wireless network is not working reliably,Technical,train
+T112,I do not understand the instructions for the coding assignment,Assessment,train
+T113,Can you confirm whether my leave application was approved,Attendance,test
+T114,Who is conducting the next scheduled class,Schedule,train
+T115,Please confirm the start time of tomorrow's class,Schedule,train
+T116,I received feedback but my practical score is not recorded,Assessment,test
+T117,I want feedback on my submitted project,Assessment,train
+T118,Please approve my leave for a personal commitment,Attendance,train
+T119,The assessment question appears to have two correct answers,Assessment,test
+T120,Has the weekend training been postponed,Schedule,test
+T121,I cannot save the notebook because the disk is full,Technical,validation
+T122,The reset password email link is not working,Technical,test
+T123,Where can I check my score for the quiz,Assessment,train
+T124,I want to confirm the schedule for our use case presentation,Schedule,train
+T125,Is it possible to reopen the assessment for me,Assessment,train
+T126,My project score is missing from the grade report,Assessment,test
+T127,I was unable to attend the session due to a transport issue,Attendance,train
+T128,Please share the evaluation comments for my project,Assessment,train
+T129,I joined the session but the register shows absent,Attendance,train
+T130,Will our presentation be held in the morning or afternoon,Schedule,test
+T131,Is today's training session moved to another time,Schedule,train
+T132,My account is locked after several login attempts,Technical,train
+T133,Has the afternoon session been rescheduled,Schedule,train
+T134,The online class attendance was not recorded for me,Attendance,validation
+T135,Please confirm the marks I received in the quiz,Assessment,train
+T136,Our college class overlaps with training and we need a different slot,Schedule,train
+T137,Is a makeup class scheduled for the cancelled training,Schedule,train
+T138,My editor reports that the Python environment is unavailable,Technical,test
+T139,My internet connection drops during the online lab,Technical,train
+T140,Where should I submit my completed project,Assessment,train
+T141,I was in the meeting but the attendance sheet shows absent,Attendance,validation
+T142,I attended half the class but was marked absent,Attendance,train
+T143,I want to know the planned start date of the next module,Schedule,validation
+T144,The grade sheet does not include my assignment marks,Assessment,test
+T145,I cannot open the lecture recording,Technical,train
+T146,Please clarify the attendance rule for partial participation,Attendance,train
+T147,Will the missed training session be conducted again,Schedule,train
+T148,What criteria will be used to grade the assignment,Assessment,train
+T149,Where can I view my total attendance,Attendance,train
+T150,I want to improve my previous assignment score,Assessment,validation
+T151,My previous lecture caused me to miss the attendance check,Attendance,test
+T152,Can I get additional time for the coding test,Assessment,test
+T153,I need to plan around the scheduled demo slot,Schedule,test
+T154,I submitted the wrong assignment file,Assessment,train
+T155,The student portal dashboard will not load,Technical,validation
+T156,I cannot maintain a network connection in the lab,Technical,train
+T157,How can I check my current attendance percentage,Attendance,train
+T158,Jupyter cannot find my Python interpreter,Technical,test
+T159,Please explain the minimum attendance policy,Attendance,train
+T160,My bus was delayed and I could not attend training,Attendance,train
+T161,My learning dashboard keeps showing a loading spinner,Technical,validation
+T162,Please guide me about reporting an absence due to travel,Attendance,train
+T163,I was late because my college lecture ended after training started,Attendance,test
+T164,Please send the class plan for the coming week,Schedule,train
+T165,I need to know the room allocated to our batch,Schedule,train
+T166,The submit button on the portal is broken,Technical,train
+T167,I need the trainer details for the next scheduled session,Schedule,train
+T168,What time does the next training session start,Schedule,train
+T169,I was delayed and missed the attendance check,Attendance,train
+T170,The meeting software stops working at startup,Technical,test
+T171,Please update the result for my evaluated project,Assessment,test
+T172,Please confirm whether the class time has changed,Schedule,train
+T173,The campus Wi-Fi disconnects repeatedly,Technical,train
+T174,I cannot reset my portal password because the link fails,Technical,test
+T175,I need clarification on the assignment question,Assessment,train
+T176,I missed class because of transport delays,Attendance,train
+T177,Should I upload a notebook or a Python file for the exercise,Assessment,train
+T178,I need the deadline for the pending assignment,Assessment,validation
+T179,Please guide me on the late attendance procedure,Attendance,train
+T180,Please share the scoring rubric for the project,Assessment,train
+T181,I cannot install the required Python package,Technical,train
+T182,I need to submit a leave application for tomorrow,Attendance,train
+T183,I cannot enable my microphone because of a device error,Technical,train
+T184,Can I replace the notebook I submitted for grading,Assessment,train
+T185,Please consider my late arrival due to an academic class,Attendance,test
+T186,Jupyter restarts whenever I execute my program,Technical,train
+T187,I want to apply for leave for one session,Attendance,train
+T188,Please confirm which trainer is assigned to tomorrow's session,Schedule,train
+T189,I need to know the minimum attendance requirement,Attendance,train
+T190,How much attendance must I maintain to be eligible,Attendance,train
+T191,The assignment upload page displays a server error,Technical,train
+T192,Where should I send my leave request,Attendance,train
+T193,Please confirm the starting date of the new topic,Schedule,validation
+T194,I received conflicting information about the training time,Schedule,test
+T195,The attendance record does not show my leave approval,Attendance,train
+T196,Do we have a scheduled class on the holiday,Schedule,train
+T197,When will the next module begin,Schedule,validation
+T198,The sign-in system has blocked access to my account,Technical,train
+T199,Please share the presentation time slot for my group,Schedule,train
+T200,Please update the register with my approved leave,Attendance,train
+T201,How long is today's training session,Schedule,validation
+T202,Please explain whether extra time is permitted for an assessment,Assessment,test
+T203,The portal page freezes when I open my dashboard,Technical,validation
+T204,Will the session be cancelled because of the holiday,Schedule,train
+T205,The portal rejects my password every time,Technical,train
+T206,I want to know my attendance status for this month,Attendance,train
+T207,Please check whether my assignment has been assessed,Assessment,train
+T208,Can I get a summary of my attendance for the semester,Attendance,test
+T209,The meeting app crashes when I join the live class,Technical,test
+T210,An absence was recorded even though the session did not happen,Attendance,validation
+T211,I need to know when the session will finish,Schedule,validation
+T212,I need guidance on completing an unfinished test,Assessment,test
+T213,Please tell me whether corrections are accepted after grading,Assessment,validation
+T214,I need the timing of the upcoming training session,Schedule,train
+T215,The LMS password recovery page shows an error,Technical,test
+T216,I want to understand the assessment marking scheme,Assessment,train
+T217,Please confirm whether Saturday's session is scheduled,Schedule,test
+T218,I want to request a recheck of my quiz score,Assessment,train
+T219,Can you explain why my project lost marks,Assessment,train
+T220,I receive an application error while entering the video call,Technical,test
+T221,The notebook cannot connect to the configured interpreter,Technical,test
+T222,The required Python module will not install,Technical,train
+T223,The computer in my lab seat will not boot,Technical,train
+T224,My Python notebook kernel keeps crashing,Technical,train
+T225,I have already emailed my leave request but it is pending,Attendance,test
+T226,My submitted work has not received a score yet,Assessment,train
+T227,The package installation fails on my system,Technical,train
+T228,Please allow me to resubmit my assignment with the correct file,Assessment,train
+T229,Is the weekend workshop still happening as planned,Schedule,test
+T230,Please review the wording of the quiz question,Assessment,test
+T231,The file uploader fails even with a valid file,Technical,train
+T232,Which classroom is assigned for our next session,Schedule,train
+T233,The practice file will not open in Jupyter,Technical,train
+T234,My online classroom application closes suddenly,Technical,test
+T235,Please correct my attendance for the class I attended,Attendance,train
+T236,Please tell me the attendance percentage recorded for me,Attendance,train
+T237,Where will the upcoming offline class take place,Schedule,train
+T238,The PC in the lab has stopped working,Technical,train
+T239,The microphone is not detected in the meeting app,Technical,train
+T240,What is the submission deadline for this assessment,Assessment,validation

@@ -1,0 +1,61 @@
+CAMPUS HELPDESK AI — MODEL EVALUATION REPORT
+================================================================
+Selected Model (strictly by Validation Macro F1): TF-IDF + Logistic Regression
+Justification: TF-IDF + Logistic Regression achieved a higher validation macro F1-score (0.9389 vs 0.6869) on the 32-record validation split and was selected before evaluating the held-out test split.
+
+--- VALIDATION SPLIT (n = 32) ---
+TF-IDF + Logistic Regression | Accuracy: 0.9375 | Macro F1: 0.9389
+              precision    recall  f1-score   support
+
+  Assessment     1.0000    0.8750    0.9333         8
+  Attendance     1.0000    0.8750    0.9333         8
+    Schedule     0.8000    1.0000    0.8889         8
+   Technical     1.0000    1.0000    1.0000         8
+
+    accuracy                         0.9375        32
+   macro avg     0.9500    0.9375    0.9389        32
+weighted avg     0.9500    0.9375    0.9389        32
+
+Embedding + LSTM (32 units)  | Accuracy: 0.7188 | Macro F1: 0.6869
+              precision    recall  f1-score   support
+
+  Assessment     0.6667    0.7500    0.7059         8
+  Attendance     0.6667    0.2500    0.3636         8
+    Schedule     0.6364    0.8750    0.7368         8
+   Technical     0.8889    1.0000    0.9412         8
+
+    accuracy                         0.7188        32
+   macro avg     0.7146    0.7188    0.6869        32
+weighted avg     0.7146    0.7188    0.6869        32
+
+--- HELD-OUT TEST SPLIT (n = 48, evaluated once after selection) ---
+TF-IDF + Logistic Regression | Accuracy: 0.9583 | Macro F1: 0.9583 | Precision: 0.9599 | Recall: 0.9583
+              precision    recall  f1-score   support
+
+  Assessment     1.0000    0.9167    0.9565        12
+  Attendance     0.9167    0.9167    0.9167        12
+    Schedule     0.9231    1.0000    0.9600        12
+   Technical     1.0000    1.0000    1.0000        12
+
+    accuracy                         0.9583        48
+   macro avg     0.9599    0.9583    0.9583        48
+weighted avg     0.9599    0.9583    0.9583        48
+
+Embedding + LSTM (32 units)  | Accuracy: 0.7500 | Macro F1: 0.7426 | Precision: 0.8049 | Recall: 0.7500
+              precision    recall  f1-score   support
+
+  Assessment     0.6250    0.8333    0.7143        12
+  Attendance     0.8889    0.6667    0.7619        12
+    Schedule     1.0000    0.5000    0.6667        12
+   Technical     0.7059    1.0000    0.8276        12
+
+    accuracy                         0.7500        48
+   macro avg     0.8049    0.7500    0.7426        48
+weighted avg     0.8049    0.7500    0.7426        48
+
+--- CONFUSION ANALYSIS (TF-IDF + Logistic Regression) ---
+On the 48-record held-out test set, 2 message(s) were misclassified. Observed confusions (Actual -> Predicted): Assessment -> Attendance (1), Attendance -> Schedule (1).
+
+Misclassified Test Messages:
+  - Actual: Attendance | Predicted: Schedule | Message: I could not reach training on time because of a college class
+  - Actual: Assessment | Predicted: Attendance | Message: I need guidance on completing an unfinished test

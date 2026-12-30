@@ -1,0 +1,297 @@
+{
+  "selected_model_key": "logistic_regression",
+  "selected_model_name": "TF-IDF + Logistic Regression",
+  "selection_criterion": "Validation Macro F1-score (tie-breaker: Logistic Regression)",
+  "selection_justification": "TF-IDF + Logistic Regression achieved a higher validation macro F1-score (0.9389 vs 0.6869) on the 32-record validation split and was selected before evaluating the held-out test split.",
+  "manual_review_threshold": 0.6,
+  "categories": [
+    "Assessment",
+    "Attendance",
+    "Schedule",
+    "Technical"
+  ],
+  "dataset_summary": {
+    "rows": 240,
+    "columns": 4,
+    "column_names": [
+      "ticket_id",
+      "message",
+      "category",
+      "split"
+    ],
+    "null_counts": {
+      "ticket_id": 0,
+      "message": 0,
+      "category": 0,
+      "split": 0
+    },
+    "blank_counts": {
+      "ticket_id": 0,
+      "message": 0,
+      "category": 0,
+      "split": 0
+    },
+    "duplicate_rows": 0,
+    "duplicate_ticket_ids": 0,
+    "duplicate_exact_messages": 0,
+    "duplicate_norm_messages": 0,
+    "cross_split_overlaps": {
+      "train_vs_validation": 0,
+      "train_vs_test": 0,
+      "validation_vs_test": 0
+    },
+    "category_counts": {
+      "Assessment": 60,
+      "Attendance": 60,
+      "Schedule": 60,
+      "Technical": 60
+    },
+    "split_counts": {
+      "train": 160,
+      "test": 48,
+      "validation": 32
+    },
+    "split_by_category": {
+      "train": {
+        "Assessment": 40,
+        "Attendance": 40,
+        "Schedule": 40,
+        "Technical": 40
+      },
+      "validation": {
+        "Assessment": 8,
+        "Attendance": 8,
+        "Schedule": 8,
+        "Technical": 8
+      },
+      "test": {
+        "Assessment": 12,
+        "Attendance": 12,
+        "Schedule": 12,
+        "Technical": 12
+      }
+    },
+    "message_length_overall": {
+      "char_min": 23,
+      "char_mean": 48.76,
+      "char_median": 49.0,
+      "char_max": 69,
+      "word_min": 5,
+      "word_mean": 8.57,
+      "word_median": 8.5,
+      "word_max": 13
+    },
+    "message_length_by_category": {
+      "Assessment": {
+        "count": 60,
+        "char_mean": 49.87,
+        "word_min": 6,
+        "word_mean": 8.67,
+        "word_median": 9.0,
+        "word_max": 12
+      },
+      "Attendance": {
+        "count": 60,
+        "char_mean": 50.68,
+        "word_min": 6,
+        "word_mean": 9.05,
+        "word_median": 9.0,
+        "word_max": 12
+      },
+      "Schedule": {
+        "count": 60,
+        "char_mean": 48.97,
+        "word_min": 6,
+        "word_mean": 8.65,
+        "word_median": 9.0,
+        "word_max": 13
+      },
+      "Technical": {
+        "count": 60,
+        "char_mean": 45.53,
+        "word_min": 5,
+        "word_mean": 7.9,
+        "word_median": 8.0,
+        "word_max": 11
+      }
+    },
+    "data_quality_issues": [],
+    "handling_strategy": "No missing values, duplicate records, duplicate messages, or cross-split overlaps were found. All 240 original records and predefined splits were preserved intact."
+  },
+  "models": {
+    "logistic_regression": {
+      "model_name": "TF-IDF + Logistic Regression",
+      "architecture_summary": "Scikit-learn Pipeline: TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True, vocab_size=1285 fitted on train only) -> LogisticRegression(C=2.0, solver='lbfgs', max_iter=1000, random_state=42)",
+      "tfidf_vocabulary_size": 1285,
+      "val_accuracy": 0.9375,
+      "val_macro_f1": 0.9389,
+      "val_classification_report_text": "              precision    recall  f1-score   support\n\n  Assessment     1.0000    0.8750    0.9333         8\n  Attendance     1.0000    0.8750    0.9333         8\n    Schedule     0.8000    1.0000    0.8889         8\n   Technical     1.0000    1.0000    1.0000         8\n\n    accuracy                         0.9375        32\n   macro avg     0.9500    0.9375    0.9389        32\nweighted avg     0.9500    0.9375    0.9389        32\n",
+      "test_accuracy": 0.9583,
+      "test_macro_f1": 0.9583,
+      "test_macro_precision": 0.9599,
+      "test_macro_recall": 0.9583,
+      "test_classification_report_text": "              precision    recall  f1-score   support\n\n  Assessment     1.0000    0.9167    0.9565        12\n  Attendance     0.9167    0.9167    0.9167        12\n    Schedule     0.9231    1.0000    0.9600        12\n   Technical     1.0000    1.0000    1.0000        12\n\n    accuracy                         0.9583        48\n   macro avg     0.9599    0.9583    0.9583        48\nweighted avg     0.9599    0.9583    0.9583        48\n",
+      "confusion_matrix": [
+        [
+          11,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          11,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "lstm": {
+      "model_name": "Embedding + LSTM (32 units)",
+      "architecture_summary": "Keras Sequential: Input(40) -> Embedding(vocab_size=394, output_dim=32, mask_zero=True) -> LSTM(32) -> Dense(4, activation='softmax') | Adam, SparseCategoricalCrossentropy, batch_size=16, epochs=10",
+      "vocab_size": 394,
+      "max_len": 40,
+      "val_accuracy": 0.7188,
+      "val_macro_f1": 0.6869,
+      "final_train_accuracy": 1.0,
+      "final_train_loss": 0.263,
+      "final_val_loss": 0.6425,
+      "history": {
+        "accuracy": [
+          0.2688,
+          0.3875,
+          0.6687,
+          0.8625,
+          0.8938,
+          0.8875,
+          0.8438,
+          0.9125,
+          0.9625,
+          1.0
+        ],
+        "val_accuracy": [
+          0.25,
+          0.2812,
+          0.4688,
+          0.6562,
+          0.75,
+          0.8125,
+          0.7188,
+          0.75,
+          0.75,
+          0.7188
+        ],
+        "loss": [
+          1.3851,
+          1.3718,
+          1.3527,
+          1.3167,
+          1.2419,
+          1.0881,
+          0.8838,
+          0.6653,
+          0.4428,
+          0.263
+        ],
+        "val_loss": [
+          1.3811,
+          1.3717,
+          1.355,
+          1.3214,
+          1.2475,
+          1.1136,
+          0.9683,
+          0.8308,
+          0.6962,
+          0.6425
+        ]
+      },
+      "val_classification_report_text": "              precision    recall  f1-score   support\n\n  Assessment     0.6667    0.7500    0.7059         8\n  Attendance     0.6667    0.2500    0.3636         8\n    Schedule     0.6364    0.8750    0.7368         8\n   Technical     0.8889    1.0000    0.9412         8\n\n    accuracy                         0.7188        32\n   macro avg     0.7146    0.7188    0.6869        32\nweighted avg     0.7146    0.7188    0.6869        32\n",
+      "test_accuracy": 0.75,
+      "test_macro_f1": 0.7426,
+      "test_macro_precision": 0.8049,
+      "test_macro_recall": 0.75,
+      "test_classification_report_text": "              precision    recall  f1-score   support\n\n  Assessment     0.6250    0.8333    0.7143        12\n  Attendance     0.8889    0.6667    0.7619        12\n    Schedule     1.0000    0.5000    0.6667        12\n   Technical     0.7059    1.0000    0.8276        12\n\n    accuracy                         0.7500        48\n   macro avg     0.8049    0.7500    0.7426        48\nweighted avg     0.8049    0.7500    0.7426        48\n",
+      "confusion_matrix": [
+        [
+          10,
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          8,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          6,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          12
+        ]
+      ]
+    }
+  },
+  "selected_confusion_analysis": {
+    "total_errors": 2,
+    "confused_pairs": [
+      {
+        "actual": "Assessment",
+        "predicted": "Attendance",
+        "count": 1
+      },
+      {
+        "actual": "Attendance",
+        "predicted": "Schedule",
+        "count": 1
+      }
+    ],
+    "misclassified_examples": [
+      {
+        "message": "I could not reach training on time because of a college class",
+        "actual": "Attendance",
+        "predicted": "Schedule"
+      },
+      {
+        "message": "I need guidance on completing an unfinished test",
+        "actual": "Assessment",
+        "predicted": "Attendance"
+      }
+    ],
+    "summary": "On the 48-record held-out test set, 2 message(s) were misclassified. Observed confusions (Actual -> Predicted): Assessment -> Attendance (1), Attendance -> Schedule (1)."
+  },
+  "artifacts": {
+    "evaluation_results_csv": "D:\\calibo\\Helpdesk\\Campus_Helpdesk_AI\\outputs\\evaluation_results.csv",
+    "classification_report_txt": "D:\\calibo\\Helpdesk\\Campus_Helpdesk_AI\\outputs\\classification_report.txt",
+    "confusion_matrix_png": "D:\\calibo\\Helpdesk\\Campus_Helpdesk_AI\\outputs\\confusion_matrix.png",
+    "model_comparison_png": "D:\\calibo\\Helpdesk\\Campus_Helpdesk_AI\\outputs\\model_comparison.png",
+    "training_curves_png": "D:\\calibo\\Helpdesk\\Campus_Helpdesk_AI\\outputs\\training_curves.png"
+  },
+  "limitations": [
+    "Small fictional dataset (240 total records; 160 train, 32 validation, 48 test) limits coverage of unseen slang, typos, and domain phrasing.",
+    "Single-label dataset: multi-issue detection and priority assignment are transparent rule-based heuristics rather than trained classifiers.",
+    "Predicted class probabilities are uncalibrated model scores; a high score does not guarantee correctness.",
+    "Staff controls are demonstration workflows without role-based authentication.",
+    "This application is an educational prototype designed to assist staff routing, not a production helpdesk."
+  ]
+}
